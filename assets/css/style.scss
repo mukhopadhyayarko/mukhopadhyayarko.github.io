@@ -1,0 +1,39 @@
+---
+---
+
+@import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;500;600;700&display=swap');
+@import "{{ site.theme }}";
+
+body {
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Name and headings */
+h1, h2, h3 {
+    color: #222222;
+    font-weight: 600;
+}
+
+/* Hyperlinks */
+a {
+    color: #24578A;
+}
+
+/* Profile photograph */
+header img {
+    width: 220px;
+    border-radius: 4px;
+}
+
+/* Website width */
+.wrapper {
+    max-width: 1000px;
+    width: 100%;
+}
+
+/* Main content */
+section {
+    width: 65%;
+}
