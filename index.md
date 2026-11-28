@@ -2,9 +2,7 @@
 layout: default
 ---
 
-I am a Master's student in Economics at the Indian Statistical Institute. Previously, I studied Economics at Shri Ram College of Commerce.
-
-My research interests lie in macroeconomics and microeconomic theory.
+I am a Master's student in Economics at the Indian Statistical Institute, Delhi. Previously, I studied Economics at Shri Ram College of Commerce.
 
 ### Working Papers
 
