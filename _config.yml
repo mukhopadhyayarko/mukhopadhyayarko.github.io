@@ -2,7 +2,12 @@ theme: jekyll-theme-minimal
 
 title: Arko Mukhopadhyay
 
+logo: /profile.jpg
+
 description: >-
-  Indian Statistical Institute, Delhi
+  Indian Statistical Institute, Delhi<br><br>
+  <a href="YOUR_GOOGLE_DRIVE_CV_LINK" target="_blank">CV</a><br><br>
+  <a href="mailto:arkomukhopadhyay17@gmail.com">arkomukhopadhyay17@gmail.com</a><br>
+  <a href="mailto:arko25q@isid.ac.in">arko25q@isid.ac.in</a>
 
 show_downloads: false
