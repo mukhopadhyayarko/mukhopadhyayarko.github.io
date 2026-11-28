@@ -2,7 +2,12 @@
 ---
 
 @import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;500;600;700&display=swap');
+
 @import "{{ site.theme }}";
+
+header p.view {
+    display: none;
+}
 
 body {
     font-family: 'Source Serif 4', Georgia, serif;
@@ -25,12 +30,6 @@ a {
 header img {
     width: 220px;
     border-radius: 4px;
-}
-
-/* Website width */
-.wrapper {
-    max-width: 1000px;
-    width: 100%;
 }
 
 /* Main content */
