@@ -8,7 +8,7 @@ I am a Master's student in Economics at the Indian Statistical Institute, Delhi.
 
 <div class="paper">
   <strong>Optimal Insurance and Taxation Under Automation Risks</strong>
-  <a href="GOOGLE_DRIVE_LINK_1" target="_blank">[Paper]</a>
+  <a href="https://drive.google.com/file/d/1C2pr7MCm2NYFNZpRzfG97sNqMvEvwbgk/view?usp=sharing" target="_blank">[Paper]</a>
 
   <details>
     <summary>Abstract</summary>
@@ -20,7 +20,7 @@ I am a Master's student in Economics at the Indian Statistical Institute, Delhi.
 
 <div class="paper">
   <strong>Robust Contracts Under Common Agency</strong>
-  <a href="GOOGLE_DRIVE_LINK_2" target="_blank">[Paper]</a>
+  <a href="https://drive.google.com/file/d/1dE_hgXFYyrUcwy7EsoCJZAIXYQOfWJCw/view?usp=sharing" target="_blank">[Paper]</a>
 
   <details>
     <summary>Abstract</summary>
